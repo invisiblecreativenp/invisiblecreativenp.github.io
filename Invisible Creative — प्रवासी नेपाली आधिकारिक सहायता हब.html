@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="ne">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Invisible Creative — प्रवासी नेपाली आधिकारिक सहायता हब</title>
+  <meta name="description" content="Official UIDAI Form 7 policy template, verified Nepal & India government contacts, and Indo-Nepal bank remittance cheatsheet by Invisible Creative (@invisiblecreativenp)." />
+  <style>
+    :root {
+      --navy: #0b1d33;
+      --navy-light: #132c4d;
+      --blue: #0f3e92;
+      --blue-soft: #eff6ff;
+      --gold: #facc15;
+      --gold-dark: #a16207;
+      --bg: #eef3f9;
+      --card: #ffffff;
+      --ink: #0f172a;
+      --muted: #475569;
+      --border: #cbd5e1;
+      --green: #047857;
+      --green-bg: #ecfdf5;
+      --red: #b91c1c;
+      --red-bg: #fef2f2;
+      --amber: #b45309;
+      --amber-bg: #fffbeb;
+      --radius: 18px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans Devanagari", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.55;
+      padding-bottom: 48px;
+    }
+
+    .topbar {
+      background: linear-gradient(135deg, var(--navy) 0%, #102a4e 100%);
+      color: #fff;
+      padding: 28px 18px 24px;
+      border-bottom: 4px solid var(--gold);
+    }
+
+    .wrap {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+
+    .brand-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+    }
+
+    .brand-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(250, 204, 21, 0.16);
+      border: 1px solid var(--gold);
+      color: var(--gold);
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.3px;
+    }
+
+    .handle {
+      color: #cbd5e1;
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .topbar h1 {
+      font-size: clamp(22px, 5vw, 30px);
+      line-height: 1.25;
+      margin-bottom: 8px;
+    }
+
+    .topbar p {
+      color: #e2e8f0;
+      font-size: 14.5px;
+      max-width: 640px;
+    }
+
+    .nav-tabs {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin: -18px auto 18px;
+      padding: 0 14px;
+      max-width: 760px;
+    }
+
+    .tab-btn {
+      border: 2px solid var(--border);
+      background: #fff;
+      color: var(--ink);
+      padding: 12px 8px;
+      border-radius: 14px;
+      font-size: 13.5px;
+      font-weight: 700;
+      cursor: pointer;
+      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.08);
+      transition: all 0.18s ease;
+      text-align: center;
+    }
+
+    .tab-btn.active {
+      background: var(--gold);
+      border-color: var(--gold-dark);
+      color: var(--navy);
+    }
+
+    .main {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 0 14px;
+    }
+
+    .panel { display: none; }
+    .panel.active { display: block; }
+
+    .card {
+      background: var(--card);
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px;
+      margin-bottom: 14px;
+      box-shadow: 0 4px 14px rgba(15, 23, 42, 0.04);
+    }
+
+    .card-title {
+      font-size: 17px;
+      font-weight: 800;
+      color: var(--navy);
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .stat-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 10px;
+      margin-top: 8px;
+    }
+
+    .stat {
+      border-radius: 14px;
+      padding: 14px;
+      text-align: center;
+      border: 2px solid transparent;
+    }
+
+    .stat.red { background: var(--red-bg); border-color: #fca5a5; }
+    .stat.navy { background: var(--navy); border-color: var(--gold); color: #fff; }
+    .stat.blue { background: var(--blue-soft); border-color: #93c5fd; }
+
+    .stat .num {
+      font-size: 28px;
+      font-weight: 900;
+      line-height: 1.15;
+    }
+
+    .stat.red .num { color: var(--red); }
+    .stat.navy .num { color: var(--gold); }
+    .stat.blue .num { color: var(--blue); }
+
+    .stat .lbl {
+      font-size: 12.5px;
+      margin-top: 4px;
+      font-weight: 600;
+    }
+
+    .timeline {
+      display: grid;
+      gap: 10px;
+      margin-top: 8px;
+    }
+
+    .tl-item {
+      display: grid;
+      grid-template-columns: 76px 1fr;
+      gap: 12px;
+      align-items: start;
+      background: #f8fafc;
+      border-left: 4px solid var(--blue);
+      padding: 11px 12px;
+      border-radius: 0 12px 12px 0;
+    }
+
+    .tl-year {
+      font-weight: 900;
+      color: var(--blue);
+      font-size: 15px;
+    }
+
+    .alert {
+      border-radius: 14px;
+      padding: 12px 14px;
+      font-size: 13.5px;
+      margin-bottom: 14px;
+      border: 1.5px solid;
+    }
+
+    .alert.warn {
+      background: var(--red-bg);
+      border-color: #fca5a5;
+      color: #7f1d1d;
+    }
+
+    .alert.info {
+      background: var(--green-bg);
+      border-color: #6ee7b7;
+      color: #064e3b;
+    }
+
+    .input-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin: 10px 0 12px;
+    }
+
+    @media (max-width: 520px) {
+      .input-row { grid-template-columns: 1fr; }
+      .tab-btn { font-size: 12.5px; padding: 10px 4px; }
+    }
+
+    label {
+      display: block;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--muted);
+      margin-bottom: 4px;
+    }
+
+    input[type="text"] {
+      width: 100%;
+      padding: 10px 12px;
+      border-radius: 10px;
+      border: 1.5px solid var(--border);
+      font-size: 14px;
+      font-family: inherit;
+    }
+
+    input[type="text"]:focus {
+      outline: none;
+      border-color: var(--blue);
+    }
+
+    pre.template-box {
+      background: #0f172a;
+      color: #f8fafc;
+      padding: 14px;
+      border-radius: 12px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 12.5px;
+      white-space: pre-wrap;
+      word-break: break-word;
+      line-height: 1.5;
+      border: 2px solid var(--gold);
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: var(--blue);
+      color: #fff;
+      border: none;
+      padding: 11px 18px;
+      border-radius: 12px;
+      font-size: 14px;
+      font-weight: 700;
+      cursor: pointer;
+      margin-top: 10px;
+      width: 100%;
+      transition: background 0.15s ease;
+    }
+
+    .btn-primary:hover { background: #1d4ed8; }
+    .btn-primary.copied { background: var(--green); }
+
+    .dir-item {
+      border: 1.5px solid var(--border);
+      border-radius: 14px;
+      padding: 13px 14px;
+      margin-bottom: 10px;
+      background: #f8fafc;
+    }
+
+    .dir-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 6px;
+    }
+
+    .dir-name {
+      font-weight: 800;
+      color: var(--navy);
+      font-size: 15px;
+    }
+
+    .pill {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: var(--blue-soft);
+      color: var(--blue);
+    }
+
+    .pill.np { background: var(--red-bg); color: var(--red); }
+    .pill.in { background: var(--amber-bg); color: var(--amber); }
+    .pill.free { background: var(--green-bg); color: var(--green); }
+
+    .dir-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 8px;
+    }
+
+    .chip-link {
+      display: inline-block;
+      text-decoration: none;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--blue);
+      background: #fff;
+      border: 1.5px solid #bfdbfe;
+      padding: 5px 10px;
+      border-radius: 8px;
+    }
+
+    .chip-link:hover { background: var(--blue-soft); }
+
+    .bank-row {
+      border: 1.5px solid var(--border);
+      border-radius: 14px;
+      padding: 14px;
+      margin-bottom: 10px;
+      background: #fff;
+    }
+
+    .bank-row h3 {
+      font-size: 15.5px;
+      color: var(--navy);
+      margin-bottom: 5px;
+    }
+
+    .bank-row p {
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+
+    .highlight {
+      color: var(--green);
+      font-weight: 800;
+    }
+
+    .footer {
+      max-width: 760px;
+      margin: 22px auto 0;
+      padding: 16px 14px 0;
+      font-size: 12px;
+      color: var(--muted);
+      text-align: center;
+      border-top: 1px solid var(--border);
+    }
+
+    .footer p + p { margin-top: 6px; }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap">
+      <div class="brand-row">
+        <span class="brand-badge">NO BAKWAS • आधिकारिक सहायता हब</span>
+        <span class="handle">@invisiblecreativenp</span>
+      </div>
+      <h1>Invisible Creative — प्रवासी नेपाली गाइड र प्रमाण हब</h1>
+      <p>सस्तो हल्ला होइन, सीधा आधिकारिक तथ्य। UIDAI Form 7 नीतिगत निवेदन टेम्प्लेट, दुवै देशका सरकारी हेल्पलाइन र नेपाल पैसा पठाउने सही बैंक शुल्क सूची।</p>
+    </div>
+  </header>
+
+  <nav class="nav-tabs" aria-label="Resource Sections">
+    <button class="tab-btn active" onclick="openTab('form7', this)">1. Form 7 र टेम्प्लेट</button>
+    <button class="tab-btn" onclick="openTab('contacts', this)">2. आधिकारिक सम्पर्क</button>
+    <button class="tab-btn" onclick="openTab('banks', this)">3. बैंक र रेमिट्यान्स</button>
+  </nav>
+
+  <main class="main">
+    <!-- TAB 1: FORM 7 & POLICY TEMPLATE -->
+    <section id="tab-form7" class="panel active">
+      <div class="alert warn">
+        <strong>गोपनीयता चेतावनी:</strong> सार्वजनिक कमेन्ट वा अनौपचारिक एजेन्टलाई आफ्नो आधार नम्बर, OTP, वा नागरिकता/पासपोर्टको फोटो कहिल्यै नपठाउनुहोस्।
+      </div>
+
+      <div class="card">
+        <div class="card-title">📊 मुख्य आधिकारिक डेटा (किन One-Time Correction चाहिन्छ?)</div>
+        <div class="stat-grid">
+          <div class="stat red">
+            <div class="num">11,272</div>
+            <div class="lbl">पूरै भारतमा दर्ता विदेशी आधार<br>(UIDAI CEO जवाफ, PTI Nov 2025)</div>
+          </div>
+          <div class="stat navy">
+            <div class="num">134 करोड</div>
+            <div class="lbl">भारतमा कुल सक्रिय आधार<br>(Dec 2026)</div>
+          </div>
+          <div class="stat blue">
+            <div class="num">545 नेपाली</div>
+            <div class="lbl">बेंगलुरु नर्थ मतदाता सूचीमा<br>(ECI SIR, Oct 2026 • HT/Scroll)</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-title">🗓️ टाइमलाइन: ग्याप कसरी बन्यो?</div>
+        <div class="timeline">
+          <div class="tl-item">
+            <div class="tl-year">2018 अघि</div>
+            <div>अक्टोबर 2018 सम्म UIDAI ले निजी सेन्टर/एजेन्सीबाट इनरोलमेन्ट चलायो। स्पष्ट Form 7 मार्गदर्शन नहुँदा धेरैको आधार सामान्य क्याटोगोरीमै बन्यो।</div>
+          </div>
+          <div class="tl-item">
+            <div class="tl-year">2023</div>
+            <div>Sept 29, 2023 संशोधन (`Regulation 28A`): विदेशी नागरिकको बसाइ/म्याद सर्त पूरा नभए आधार निष्क्रिय गर्न सकिने व्यवस्था थपियो।</div>
+          </div>
+          <div class="tl-item">
+            <div class="tl-year">2026</div>
+            <div>Form 7 सेक्सन 8(b) मा `Resident Indian → Foreign National` बदल्ने बटन अझै छैन; वयस्कले Form 9 बाट आफैँ सरेन्डर गर्न मिल्दैन।</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-title">✉️ रेडी नीतिगत निवेदन टेम्प्लेट (1-Click Copy)</div>
+        <p style="font-size:13.5px; color:var(--muted);">आधार नम्बर नखुलाई नीतिगत प्रश्न पठाउँदा आम नागरिकलाई जोखिम हुँदैन — बरु मिति र टिकट नम्बरसहितको लिखित प्रमाण सुरक्षित हुन्छ।</p>
+        <div class="input-row">
+          <div>
+            <label for="userName">तपाईंको नाम (ऐच्छिक)</label>
+            <input id="userName" type="text" placeholder="e.g. Hari Thapa" oninput="updateTemplate()" />
+          </div>
+          <div>
+            <label for="userCity">शहर / राज्य (ऐच्छिक)</label>
+            <input id="userCity" type="text" placeholder="e.g. Bengaluru, Karnataka" oninput="updateTemplate()" />
+          </div>
+        </div>
+        <pre id="emailTemplate" class="template-box"></pre>
+        <button id="copyBtn" class="btn-primary" onclick="copyTemplate()">📋 इमेल टेम्प्लेट कपी गर्नुहोस्</button>
+      </div>
+    </section>
+
+    <!-- TAB 2: OFFICIAL DIRECTORY -->
+    <section id="tabcontacts" class="panel">
+      <div class="alert info">
+        <strong>लिखित प्रमाण बनाउने क्रम:</strong> 1) UIDAI (`1947` / इमेल) → 2) Regional Office → 3) CPGRAMS (युनिक सरकारी टिकट, 21 दिनमा जवाफ) → 4) RTI (₹10, 30 दिनमा जवाफ) + नेपाली दूतावास / Hello Sarkar।
+      </div>
+
+      <div class="card">
+        <div class="card-title">🇮🇳 भारतका आधिकारिक निकायहरू</div>
+        <div class="dir-item">
+          <div class="dir-head">
+            <span class="dir-name">UIDAI (आधार मुख्य सहायता)</span>
+            <span class="pill in">India • 30 दिन</span>
+          </div>
+          <div style="font-size:13px; color:var(--muted);">Nationality चेक अनलाइन देखिँदैन — 1947 वा तोकिएको Aadhaar Seva Kendra (ASK) बाट मात्र बुझ्नुहोस्।</div>
+          <div class="dir-links">
+            <a class="chip-link" href="tel:1947">📞 1947 (Toll-Free)</a>
+            <a class="chip-link" href="mailto:help@uidai.gov.in">✉ help@uidai.gov.in</a>
+            <a class="chip-link" href="https://myaadhaar.uidai.gov.in/grievance-feedback/en" target="_blank" rel="noopener">🌐 Grievance Portal</a>
+          </div>
+        </div>
+
+        <div class="dir-item">
+          <div class="dir-head">
+            <span class="dir-name">UIDAI Regional Office, Bengaluru</span>
+            <span class="pill in">KA / KL / TN</span>
+          </div>
+          <div style="font-size:13px; color:var(--muted);">Khanija Bhavan, No. 49, 3rd Floor, South Wing, Race Course Road, Bengaluru – 560001</div>
+          <div class="dir-links">
+            <a class="chip-link" href="tel:08022340865">📞 080-22340865</a>
+            <a class="chip-link" href="mailto:roblr.complaint@uidai.net.in">✉ roblr.complaint@uidai.net.in</a>
+          </div>
+        </div>
+
+        <div class="dir-item">
+          <div class="dir-head">
+            <span class="dir-name">CPGRAMS &amp; RTI (लिखित सरकारी प्रमाण)</span>
+            <span class="pill in">21 / 30 दिन</span>
+          </div>
+          <div style="font-size:13px; color:var(--muted);">CPGRAMS मा युनिक रजिस्ट्रेसन नम्बर आउँछ; RTI मा ₹10 शुल्कमा 30 दिनभित्र आधिकारिक जवाफ आउनैपर्छ।</div>
+          <div class="dir-links">
+            <a class="chip-link" href="https://pgportal.gov.in/" target="_blank" rel="noopener">🌐 CPGRAMS Portal</a>
+            <a class="chip-link" href="https://rtionline.gov.in/" target="_blank" rel="noopener">🌐 RTI Online</a>
+          </div>
+        </div>
+
+        <div class="dir-item">
+          <div class="dir-head">
+            <span class="dir-name">MEA India (Northern / Nepal Division)</span>
+            <span class="pill in">Policy Desk</span>
+          </div>
+          <div class="dir-links">
+            <a class="chip-link" href="mailto:jsnorth@mea.gov.in">✉ jsnorth@mea.gov.in</a>
+            <a class="chip-link" href="mailto:helpline@mea.gov.in">✉ helpline@mea.gov.in</a>
+          </div>
+        </div>
+
+        <div class="dir-item">
+          <div class="dir-head">
+            <span class="dir-name">निःशुल्क कानुनी सहायता (NALSA / KSLSA)</span>
+            <span class="pill free">FREE • 24×7</span>
+          </div>
+          <div style="font-size:13px; color:var(--muted);">Nyaya Degula Building, 1st Floor, H. Siddaiah Road, Bengaluru – 560027</div>
+          <div class="dir-links">
+            <a class="chip-link" href="tel:15100">📞 15100 (Helpline)</a>
+            <a class="chip-link" href="tel:08022111730">📞 080-22111730</a>
+            <a class="chip-link" href="mailto:mskar-slsa@hck.gov.in">✉ mskar-slsa@hck.gov.in</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-title">🇳🇵 नेपालका आधिकारिक निकायहरू</div>
+        <div class="dir-item">
+          <div class="dir-head">
+            <span class="dir-name">नेपाली दूतावास, नयाँ दिल्ली</span>
+            <span class="pill np">Embassy</span>
+          </div>
+          <div style="font-size:13px; color:var(--muted);">Barakhamba Road, New Delhi – 110001</div>
+          <div class="dir-links">
+            <a class="chip-link" href="tel:8929601925">📞 8929601925 (Toll-Free)</a>
+            <a class="chip-link" href="tel:+911123476200">📞 +91-11 23476200</a>
+            <a class="chip-link" href="mailto:eonnewdelhi@mofa.gov.np">✉ eonnewdelhi@mofa.gov.np</a>
+            <a class="chip-link" href="mailto:consularnepalembassy@gmail.com">✉ consularnepalembassy@gmail.com</a>
+          </div>
+        </div>
+
+        <div class="dir-item">
+          <div class="dir-head">
+            <span class="dir-name">परराष्ट्र मन्त्रालय (MOFA Nepal)</span>
+            <span class="pill np">Kathmandu</span>
+          </div>
+          <div class="dir-links">
+            <a class="chip-link" href="mailto:gunaso@mofa.gov.np">✉ gunaso@mofa.gov.np</a>
+            <a class="chip-link" href="mailto:sa@mofa.gov.np">✉ sa@mofa.gov.np (South Asia)</a>
+            <a class="chip-link" href="mailto:lmd@mofa.gov.np">✉ lmd@mofa.gov.np (Diaspora)</a>
+          </div>
+        </div>
+
+        <div class="dir-item">
+          <div class="dir-head">
+            <span class="dir-name">हेलो सरकार (Hello Sarkar)</span>
+            <span class="pill np">Ticket System</span>
+          </div>
+          <div class="dir-links">
+            <a class="chip-link" href="https://gunaso.opmcm.gov.np/en/" target="_blank" rel="noopener">🌐 gunaso.opmcm.gov.np</a>
+            <a class="chip-link" href="mailto:1111@nepal.gov.np">✉ 1111@nepal.gov.np</a>
+            <a class="chip-link" href="tel:+9779851145045">💬 WhatsApp: +977-9851145045</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 3: REMITTANCE & RBI/CKYCR -->
+    <section id="tab-banks" class="panel">
+      <div class="alert info">
+        <strong>नयाँ बैंकिङ अपडेट (Dec 22, 2026):</strong> भारतको वित्त मन्त्रालयले `Central KYC Registry (CKYCR)` मा `RBI, SEBI, IRDAI, IFSCA, PFRDA` पाँचै नियामकका लागि आधार प्रमाणीकरण <strong>स्वेच्छिक (Voluntary)</strong> रहेको सूचना जारी गरेको छ — `Passport` लगायत ५ वैकल्पिक कागजात मान्य हुन्छन्।
+      </div>
+
+      <div class="card">
+        <div class="card-title">💸 भारतबाट नेपाल पैसा पठाउने सही बैंक सूची</div>
+
+        <div class="bank-row">
+          <h3>SBI → नेपाल (OnlineSBI / INB ब्राउजर — YONO एप होइन)</h3>
+          <p>Full Transaction Rights भए घरमैबाट पठाउन मिल्छ। Nepal SBI (`NSBL`) मा ≤₹50,000 पठाउँदा <span class="highlight">₹20 (India ₹10 + Nepal ₹10)</span> मात्र। अन्य नेपाली बैंक (Non-NSBL: Nabil, Sanima, Kumari आदि) मा ₹95 (+ प्रापक बैंकको शुल्क लाग्न सक्छ)। सीमा: <strong>₹2,00,000 / ट्रान्जेक्सन</strong>।</p>
+        </div>
+
+        <div class="bank-row">
+          <h3>PNB ONE (`INREMIT`, Full KYC)</h3>
+          <p>शुल्क: ₹3 प्रति ₹1,000 (न्यूनतम ₹59 GST सहित)। ≤₹50,000 पठाउँदा Everest Bank (`EBL`) मा <span class="highlight">₹177</span> (नेपाल ₹0) वा Non-EBL बैंकमा ~₹490 (Everest ह्यान्डलिङ NPR 500 सहित)।</p>
+        </div>
+
+        <div class="bank-row">
+          <h3>Bank of Baroda, Indian Bank, Union Bank, IOB, Canara Bank</h3>
+          <p>यी बैंकको शाखाबाट RBI <strong>INRF / NEFT</strong> मार्फत पठाउन मिल्छ। खाताधारक: <span class="highlight">₹2,00,000 / ट्रान्जेक्सन</span> (वार्षिक सीमा छैन)। वाक-इन नगद: ₹50,000 / ट्रान्जेक्सन (वर्षमा अधिकतम 12 पटक)।</p>
+        </div>
+
+        <div class="bank-row">
+          <h3>BHIM UPI Global &amp; QR नोट</h3>
+          <p>BHIM UPI Global केवल मर्चेन्ट QR भुक्तानी (`P2M`) को लागि मात्र हो — व्यक्तिगत बैंक खातामा पैसा ट्रान्सफर (`P2P`) हुँदैन।</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p><strong>Invisible Creative (@invisiblecreativenp)</strong> — तथ्य, डेटा र समाधानमा आधारित प्रवासी नेपाली सहायता केन्द्र।</p>
+    <p>यो जानकारी सचेतनाको लागि मात्र हो; व्यक्तिगत कानुनी वा वित्तीय निर्णयका लागि योग्य पेसेवर वा सम्बन्धित आधिकारिक कार्यालयसँग परामर्श गर्नुहोस्।</p>
+  </footer>
+
+  <script>
+    function openTab(name, btn) {
+      const idMap = { form7: 'tab-form7', contacts: 'tabcontacts', banks: 'tab-banks' };
+      document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      document.getElementById(idMap[name]).classList.add('active');
+      btn.classList.add('active');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function updateTemplate() {
+      const name = document.getElementById('userName').value.trim() || '[Your Name]';
+      const city = document.getElementById('userCity').value.trim() || '[City, State]';
+      const text = `Subject: Policy Request: One-Time Correction Mechanism for Nepali Nationals Enrolled Before 2018
+
+Respected Sir/Madam,
+
+Many lawful Nepali nationals residing and working in India enrolled for Aadhaar during the pre-2018 agency phase without clear guidance on Form 7 (Resident Foreign National). Currently, there is no clear self-update option to correct the resident category from Indian to Foreign National (Nepal), nor can adults voluntarily surrender and re-enrol.
+
+We respectfully request clarity and a peaceful One-Time Correction window so genuine residents can align their records transparently without disruption to banking, KYC, or livelihoods.
+
+Thank you,
+${name}
+${city}`;
+      document.getElementById('emailTemplate').textContent = text;
+    }
+
+    function copyTemplate() {
+      const text = document.getElementById('emailTemplate').textContent;
+      navigator.clipboard.writeText(text).then(() => {
+        const btn = document.getElementById('copyBtn');
+        btn.textContent = '✓ कपी भयो — अब आधिकारिक इमेलमा पेस्ट गर्नुहोस्!';
+        btn.classList.add('copied');
+        setTimeout(() => {
+          btn.textContent = '📋 इमेल टेम्प्लेट कपी गर्नुहोस्';
+          btn.classList.remove('copied');
+        }, 2500);
+      });
+    }
+
+    updateTemplate();
+  </script>
+</body>
+</html>
